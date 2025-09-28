@@ -1,0 +1,12 @@
+"""Write a Python program to create an empty Pygame window."""
+import pygame
+pygame.init()
+screen = pygame.display.set_mode = (500,250)
+done = False
+while not done:
+    for event in pygame.event.get():
+      if event.type == pygame.QUIT:
+        done = True
+        pygame.quit()
+    pygame.display.flip()
+    
